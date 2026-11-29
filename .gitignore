@@ -44,3 +44,5 @@ yarn-debug.log*
 # Ignore OS-specific files
 .DS_Store
 
+coverage/
+.rspec_status
